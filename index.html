@@ -46,18 +46,7 @@
 </head>
 <body class="text-slate-800 antialiased">
 
-    <!-- === API KEY (Injected by Environment) === -->
-```javascript
-// Meminta API Key secara aman agar tidak diblokir oleh GitHub
-let apiKey = localStorage.getItem('yuneat_apikey') || "";
-if (!apiKey) {
-    apiKey = prompt("Welcome! Please enter your Gemini API Key to activate AI features:");
-    if (apiKey) {
-        localStorage.setItem('yuneat_apikey', apiKey);
-    } else {
-        alert("AI features will not work without a valid API Key.");
-    }
-}
+const apiKey = ""; 
 
     <!-- === APP CONTAINER === -->
     <div id="app" class="max-w-md mx-auto min-h-screen bg-white shadow-xl relative pb-20">
